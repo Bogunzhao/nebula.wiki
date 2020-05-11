@@ -1,1 +1,1 @@
-[aasdas](baidu.com)
+[aasdas](http://baidu.com)
